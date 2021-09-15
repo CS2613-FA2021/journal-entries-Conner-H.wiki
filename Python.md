@@ -57,8 +57,6 @@ The ouput for the above code would be
 >
 >Loop 5
 
-Source for markdown code block
-[Click here](https://www.tutorialsandyou.com/markdown/how-to-write-code-blocks-in-markdown-8.html)
 
 
 ##
