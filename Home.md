@@ -5,3 +5,8 @@
 ## [JavaScript]
 ## [Matlab]
 ## [Racket]
+## Markdown Notes
+This is where anything I looked up for markdown will go to
+
+Source for markdown code block
+[Click here](https://www.tutorialsandyou.com/markdown/how-to-write-code-blocks-in-markdown-8.html)
