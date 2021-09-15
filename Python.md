@@ -1,4 +1,5 @@
 # Python Wiki
+![Python Logo from their website | link in extra sources](https://www.python.org/static/community_logos/python-logo-master-v3-TM-flattened.png)
 
 ## Classes
 Classes in python seem to work very similar to Java's classes
@@ -59,4 +60,5 @@ The ouput for the above code would be
 
 
 
-##
+## Extra Sources
+[Python Logo Link (I used PNG flattened)](https://www.python.org/community/logos/)
