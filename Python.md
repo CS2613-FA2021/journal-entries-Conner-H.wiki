@@ -1,14 +1,26 @@
 # Python Wiki
 ![Python Logo from their website | link in extra sources](https://www.python.org/static/community_logos/python-logo-master-v3-TM-flattened.png)
 
+## What is Python
+Python is a object orientated language, similar to java or c, however, it makes its self standout in a variety of ways
+
+### Declarations
+Java and C both use explicit declarations, you must state what the type of your newly created thing is, whether its an object, an integer, a boolean, and so on, so forth. 
+
+Python uses implicit declaration though, when you create a variable, no type is needed to be given to the variable when created.
+
+
+
 ## Classes
-Classes in python seem to work very similar to Java's classes
+Classes in python seems to work very similar to Java's classes
 
 Note, python classes need to be imported or in the same file
 
 [class import info](https://python-forum.io/thread-21105.html)
 
 [Source for class info ](https://www.w3schools.com/python/python_classes.asp) 
+
+### Inheritance
 
 ## Data types
 Python doesn't require code to declare data types, assumes based on input
@@ -59,6 +71,34 @@ The ouput for the above code would be
 >Loop 4
 >
 >Loop 5
+
+## Lists
+Lists are an indexed array of values, starting at index 0.
+
+```
+apple = ["apple", 2, -11.4, true]
+i = 0
+while(i < len(apple)):
+     print(apple(i) + "\n")
+
+Output:
+Apple
+2
+-11.4
+true
+```
+
+Lists can contain different types at the same time, including another list.
+
+To add a value to the list
+>you could manually concatenate the list with the value as another list
+>
+>you can use the .append method()
+
+## Dictionary
+
+## For loops
+
 
 
 
