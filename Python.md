@@ -97,8 +97,27 @@ To add a value to the list
 
 ## Dictionary
 
-## For loops
+A dictionary is a list with key-pair values. 
+it uses two values, the key, which is similar to a lists index, and the value connected to the key, similar to the value of an index.
 
+to check if a key is in a dictionary, use the in command (*key* in *dictionary*), returning true or false
+note: This can not be used to find values, 
+
+
+### Methods
+Two commonly used methods are values and pop
+
+values returns all the values of the dictionary, allowing you to search though them using in for the values instead of the keys.
+
+
+pop removes a key-pair value from a dictionary using the key to remove as the parameter
+
+Sources:
+[pop method](#https://pythonguides.com/python-dictionary-remove/)
+[values method](#https://www.w3schools.com/python/ref_dictionary_values.asp)
+
+
+## For loops
 
 
 
