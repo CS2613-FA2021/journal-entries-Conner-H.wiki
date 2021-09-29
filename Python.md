@@ -16,12 +16,36 @@ Classes in python seems to work very similar to Java's classes
 
 Note, python classes need to be imported or in the same file
 
-TO use a class, it must be imported 
-[class import info](https://python-forum.io/thread-21105.html)
+### Importing and Creating
+To create a class, the format is
+
+```
+class <class name>(file its inheriting from (if any).<class name>):
+
+    def ___init___(self, instance variables):
+
+    def <method name>(self, parameters)
+
+```
+
+To use a class, it must be imported, this is generally done at the top of a program
+
+```
+import <File Name>
+
+```
+This method works for importing any file as well, including files that just contain methods.
+
+
+
+[class set-up info](https://python-forum.io/thread-21105.html)
 
 [Source for class info ](https://www.w3schools.com/python/python_classes.asp) 
 
+
 ### Inheritance
+
+Classes can inherit from other classes in python 
 
 ## Data types
 Python doesn't require code to declare data types, assumes based on input
@@ -32,8 +56,14 @@ Python doesn't require code to declare data types, assumes based on input
 >str: a string, a sequence of char
 >
 >float: a decimal value, can be positive or negative
+>
+>bool: Just boolean values: True and False
 
->WIP
+## Logic Gates
+
+Python supports logic gates for use in boolean statements.
+
+The three main ones needed are **AND**, **OR**, and **NOT**. any other wanted logic gate can be made from a combination of these 3 gates
 
 ## if statements & while loops
 ### if statements
