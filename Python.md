@@ -16,6 +16,7 @@ Classes in python seems to work very similar to Java's classes
 
 Note, python classes need to be imported or in the same file
 
+TO use a class, it must be imported 
 [class import info](https://python-forum.io/thread-21105.html)
 
 [Source for class info ](https://www.w3schools.com/python/python_classes.asp) 
