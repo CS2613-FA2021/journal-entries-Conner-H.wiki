@@ -155,4 +155,6 @@ Sources:
 ## Extra Sources
 [Python Logo Link (I used PNG flattened)](https://www.python.org/community/logos/)
 
+[What is Python] (https://www.python.org/doc/essays/blurb/)
+
 [How to format numbers in python] (https://johnlekberg.com/blog/2020-06-27-number-fmt.html)
