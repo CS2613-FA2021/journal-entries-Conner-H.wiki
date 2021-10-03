@@ -4,6 +4,15 @@
 ## What is Python
 Python is a object orientated language, similar to java or c, however, it makes its self standout in a variety of ways
 
+### Python Interpreter
+
+Python is not compiled in the same way that Java or C is, instead it uses an interpreter, which reads the lines of codes, translating them into machine code and running them at the same time. This speeds us running a program, eliminating the need for compiling python files before running them
+
+[Interpreter info](https://docs.python.org/3/tutorial/appetite.html)
+
+###
+
+
 ### Declarations
 Java and C both use explicit declarations, you must state what the type of your newly created thing is, whether its an object, an integer, a boolean, and so on, so forth. 
 
@@ -136,6 +145,7 @@ note: This can not be used to find values,
 
 
 ### Methods
+to make a 
 Two commonly used methods are values and pop
 
 values returns all the values of the dictionary, allowing you to search though them using in for the values instead of the keys.
@@ -150,11 +160,61 @@ Sources:
 
 ## For loops
 
+## pyTest
 
+pyTest is a nonstandard add-on for python allowing you to run tests using pythons assert command to see if criterion are matching
+
+An example of this is
+```Python
+
+def test_RepW():
+    dictionary = Paragraph.make_Dictionary("Hello, hello, hello! This is a test using pytest. goodbye goodbye goodbye")
+    
+    assert replace_2W("hello", "bye", dictionary) == True
+
+```
+
+This allows for quick and easy testing of pythons methods
+
+To run pyTest, open cmd and enter your command'
+
+`python -m pytest pyTests.py`
+
+[pyTest Source 1](https://docs.pytest.org/en/stable/)
+[pyTest Source 2](https://realpython.com/pytest-python-testing/#what-makes-pytest-so-useful)
+## reading and writing from files
 
 ## Extra Sources
+
 [Python Logo Link (I used PNG flattened)](https://www.python.org/community/logos/)
 
 [What is Python] (https://www.python.org/doc/essays/blurb/)
 
 [How to format numbers in python] (https://johnlekberg.com/blog/2020-06-27-number-fmt.html)
+
+### Sources used in idea-map
+
+[is python a scripting language](https://www.tutorialspoint.com/is-python-a-scripting-language)
+
+[What is python #1](https://www.pythonforbeginners.com/learn-python/what-is-python)
+
+[What is python #2](https://www.python.org/doc/essays/blurb/)
+
+[History of python](https://www.tutorialspoint.com/history-of-python-programming)
+
+[Python Garbage Collection](https://stackify.com/python-garbage-collection/)
+
+[what is python #3](https://docs.python.org/3/tutorial/appetite.html)
+
+[Supported Paradigms](https://opensource.com/article/19/10/python-programming-paradigms)
+
+[Supported Paradigms 2] (https://cs.lmu.edu/~ray/notes/paradigms/)
+
+Textbook chapter
+Chapter 2.1 & 2.2 - Variables
+Chapter 3.4 - Functions
+Chapter 10, mainly 10.1 and 10.2 - Lists
+Chapter 11, mainly 11.1 and 11.5 - Dictionaries
+
+
+
