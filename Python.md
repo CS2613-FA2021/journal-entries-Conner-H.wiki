@@ -2,7 +2,7 @@
 ![Python Logo from their website | link in extra sources](https://www.python.org/static/community_logos/python-logo-master-v3-TM-flattened.png)
 
 ## What is Python
-Python is a object orientated language, similar to java or c, however, it makes its self standout in a variety of ways
+Python is a object orientated language, as it can make objects and classes, similar to java or c, however, it makes its self standout in a variety of ways
 
 ### Python Interpreter
 
@@ -16,7 +16,7 @@ Java and C both use explicit declarations, you must state what the type of your 
 
 Python uses implicit declaration though, when you create a variable, no type is needed to be given to the variable when created.
 
-
+[Python Declaration](https://www.tutorialspoint.com/how-to-declare-a-variable-in-python)
 
 ## Classes
 
