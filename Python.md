@@ -6,11 +6,9 @@ Python is a object orientated language, similar to java or c, however, it makes 
 
 ### Python Interpreter
 
-Python is not compiled in the same way that Java or C is, instead it uses an interpreter, which reads the lines of codes, translating them into machine code and running them at the same time. This speeds us running a program, eliminating the need for compiling python files before running them
+Python is not compiled in the same way that Java or C is, instead it uses an interpreter, which reads the lines of codes, translating them into machine code and running them at the same time. This speeds us running a program, combining compiling and executing into one step
 
 [Interpreter info](https://docs.python.org/3/tutorial/appetite.html)
-
-###
 
 
 ### Declarations
@@ -21,15 +19,17 @@ Python uses implicit declaration though, when you create a variable, no type is 
 
 
 ## Classes
+
 Classes in python seems to work very similar to Java's classes
 
 Note, python classes need to be imported or in the same file
 
 ### Importing and Creating
+
 To create a class, the format is
 
 ```
-class <class name>(file its inheriting from (if any).<class name>):
+class <class name>:
 
     def ___init___(self, instance variables):
 
@@ -47,6 +47,7 @@ This method works for importing any file as well, including files that just cont
 
 
 
+
 [class set-up info](https://python-forum.io/thread-21105.html)
 
 [Source for class info ](https://www.w3schools.com/python/python_classes.asp) 
@@ -54,7 +55,26 @@ This method works for importing any file as well, including files that just cont
 
 ### Inheritance
 
-Classes can inherit from other classes in python 
+Classes can inherit from other classes in python, to do so, when declaring a class, instead of 
+```
+class <class name>:
+
+    def ___init___(self, instance variables):
+
+    def <method name>(self, parameters)
+```
+
+Use:
+
+```
+class <class name>(<file name>.<class name of file its inheriting from>):
+
+    def ___init___(self, instance variables):
+
+    def <method name>(self, parameters)
+```
+Source:
+[Python Inheritance](https://www.w3schools.com/python/python_inheritance.asp)
 
 ## Data types
 Python doesn't require code to declare data types, assumes based on input
@@ -68,11 +88,18 @@ Python doesn't require code to declare data types, assumes based on input
 >
 >bool: Just boolean values: True and False
 
+Source:
+[Basic Python Data Types](https://pythonbasics.org/variables/)
+[More on Python Data Types](https://www.tutorialspoint.com/python/python_variable_types.htm)
+
 ## Logic Gates
 
 Python supports logic gates for use in boolean statements.
 
 The three main ones needed are **AND**, **OR**, and **NOT**. any other wanted logic gate can be made from a combination of these 3 gates
+
+Source:
+[python Logical Operators](https://www.w3schools.com/python/python_operators.asp)
 
 ## if statements & while loops
 ### if statements
@@ -112,6 +139,9 @@ The ouput for the above code would be
 >
 >Loop 5
 
+Source:
+Textbook Chapter 7.3
+
 ## Lists
 Lists are an indexed array of values, starting at index 0.
 
@@ -135,6 +165,9 @@ To add a value to the list
 >
 >you can use the .append method()
 
+Source:
+Textbook Chapter 10
+
 ## Dictionary
 
 A dictionary is a list with key-pair values. 
@@ -142,7 +175,6 @@ it uses two values, the key, which is similar to a lists index, and the value co
 
 to check if a key is in a dictionary, use the in command (*key* in *dictionary*), returning true or false
 note: This can not be used to find values, 
-
 
 ### Methods
 to make a 
@@ -156,9 +188,25 @@ pop removes a key-pair value from a dictionary using the key to remove as the pa
 Sources:
 [pop method](#https://pythonguides.com/python-dictionary-remove/)
 [values method](#https://www.w3schools.com/python/ref_dictionary_values.asp)
-
+Textbook Chapter 11
 
 ## For loops
+
+for loops are primarily used for iterating through Strings, lists, dictionaries and files
+
+To iterate through any of those: use
+```
+for key in dictionary:
+
+for letter in String:
+
+for value in list:
+
+for line in files:
+```
+
+Sources:
+Textbook Chapters 8.3, 10.3, 11.2 and 14.9 (just the code block at the start)
 
 ## pyTest
 
@@ -181,16 +229,36 @@ To run pyTest, open cmd and enter your command'
 `python -m pytest pyTests.py`
 
 [pyTest Source 1](https://docs.pytest.org/en/stable/)
+
 [pyTest Source 2](https://realpython.com/pytest-python-testing/#what-makes-pytest-so-useful)
+
 ## reading and writing from files
+
+Before reading and writing from files, you must open the file
+
+To do that, simply use
+```
+file = open(<fileName>,"Instruction"
+```
+
+The instruction is either "w" to write or "r" to read
+
+To read a line, use line = file.readLine()
+
+To write a line, use file.write(<String to enter>)
+
+Source:
+Textbook chapter 14 
 
 ## Extra Sources
 
 [Python Logo Link (I used PNG flattened)](https://www.python.org/community/logos/)
 
-[What is Python] (https://www.python.org/doc/essays/blurb/)
+[What is Python](https://www.python.org/doc/essays/blurb/)
 
-[How to format numbers in python] (https://johnlekberg.com/blog/2020-06-27-number-fmt.html)
+[How to format numbers in python](https://www.guru99.com/python-string-format.html)
+
+Anything labeled Textbook is [Think Python 2nd Edition](https://greenteapress.com/thinkpython2/html/index.html)
 
 ### Sources used in idea-map
 
@@ -200,6 +268,8 @@ To run pyTest, open cmd and enter your command'
 
 [What is python #2](https://www.python.org/doc/essays/blurb/)
 
+[How Python works Internally](https://www.geeksforgeeks.org/internal-working-of-python/)
+
 [History of python](https://www.tutorialspoint.com/history-of-python-programming)
 
 [Python Garbage Collection](https://stackify.com/python-garbage-collection/)
@@ -208,13 +278,24 @@ To run pyTest, open cmd and enter your command'
 
 [Supported Paradigms](https://opensource.com/article/19/10/python-programming-paradigms)
 
-[Supported Paradigms 2] (https://cs.lmu.edu/~ray/notes/paradigms/)
+[Supported Paradigms 2](https://cs.lmu.edu/~ray/notes/paradigms/)
 
-Textbook chapter
+[Built in Exceptions part 1](https://docs.python.org/3/library/exceptions.html)
+
+[Built in Exceptions part 2](https://python.readthedocs.io/en/stable/library/functions.html)
+
+[Python Hash Table](https://www.tutorialspoint.com/python_data_structure/python_hash_table.htm)
+
+Textbook chapters
+
 Chapter 2.1 & 2.2 - Variables
+
 Chapter 3.4 - Functions
+
 Chapter 10, mainly 10.1 and 10.2 - Lists
+
 Chapter 11, mainly 11.1 and 11.5 - Dictionaries
+
 
 
 
