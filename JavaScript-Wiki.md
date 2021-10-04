@@ -57,8 +57,6 @@ Source:
 Eloquent JavaScript - Pages 17 && 18
 
 
-
-
 ### Checking types
 
 ## Loops in JavaScript
@@ -67,7 +65,9 @@ Eloquent JavaScript - Pages 17 && 18
 
 ## Classes
 
-## Methods
+### Methods
+
+## Functions
 
 ## Arrays
 
