@@ -2,9 +2,10 @@
 ### Student number is 3658222
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Python)
-## [JavaScript]
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Javascript-Wiki)
 ## [Matlab]
 ## [Racket]
+
 ## Markdown Notes
 This is where anything I looked up for markdown will go to
 
