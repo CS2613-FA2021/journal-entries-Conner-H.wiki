@@ -5,9 +5,47 @@ console.log("Welcome to my JavaScript wiki");
 
 ## What is JavaScript
 
+### Brief Overview
+
+JavaScript, contrary to its name, is not related to Java, but is instead a popular scripting language used most prominently in web services. (Page 6)
+
+Another thing that is important to properly understand JavaScript is that their is no official standard for JavaScript.
+
+### Standard JavaScript Concepts
+
+### How does it differ to other languages
+
+### Paradigms it uses
+
+
 ## Data types in JavaScript
 
 ### Number
+
+Instead of using data-types for each type of number (i.e. int, float, double) as most other programming languages do, JavaScript combines
+them all into one datatype called number.
+
+This causes a statement like this
+
+```
+x = 4.5;
+y = 4;
+z = 3.1415926535897932383;
+console.log(typeof x);
+console.log(typeof y);
+console.log(typeof z);
+```
+
+to output
+
+>number
+>
+>number
+>
+>number
+
+Note that a JavaScript number has to to be between -2^1023 to 2^1023 before it just says infinity from my testing, so I don't see much of a size limit in terms of how large a number can be for any practical purpose.
+
 
 ### Strings
 
@@ -59,6 +97,17 @@ Eloquent JavaScript - Pages 17 && 18
 
 ### Checking types
 
+JavaScript, similarly to python, has a function that returns the type of the variable that is passed to it
+
+It is called typeof()
+
+Example:
+```
+b = "Banana";
+console.log(typeof b);
+//string
+```
+
 ## Loops in JavaScript
 
 ## Web communication
@@ -73,7 +122,7 @@ Eloquent JavaScript - Pages 17 && 18
 
 ## Asynchronous & Synchronous Programming
 
-## 
+## Lambda Functions | Anonymous Functions
 
 ## Extra sources
 console.log() came from Eloquent JavaScript page 15
