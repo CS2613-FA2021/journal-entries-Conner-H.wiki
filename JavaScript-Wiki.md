@@ -112,13 +112,66 @@ console.log(typeof b);
 
 ## Web communication
 
-## Classes
+## Functions
+
+To make a JS function use
+
+```
+const <function name> = function(parameters){
+    <function body>
+}
+```
+
+Any variable or constant declared in function is local to the function, to use a variable or constant outside of the function its declared 
+
+> return variable/constant
+
+These functions need to be declared _**before**_ it is used. 
+
+
+
+## Objects
+
+An Objects constructor is incredibly strange syntax wise in JavaScript:
+
+```
+let <objectName> = {
+    objectProperty: variable,
+    .
+    .
+    .
+    objectProperty: variable,
+}
+```
+
+For some reason, to declare a property to be attached to an object, you use a colon instead of an equals sign which is unique to JS as far as I know. It also uses comma's to separate objectProperty declarations, which combined with the implicit declaration of types, makes an object declaration look closer to a dictionary, using key value pairs, rather than a traditional object.
+
+<Look into this further>
+
+To call any of the properties in an object; just use `objectName.objectProperty` and it will return the attached value
+
+Source:
+Eloquent JS, Page 63
 
 ### Methods
 
-## Functions
+To make a method in an object, you make a function but attach it to a value within an object
+
+```
+object.method = function(parameters){
+    function body
+}
+```
+
+then to use this newly made method, simply 
+> object.method(parameters)
+
+This calls the method and returns whatever the method returns
+
+Eloquent JavaScript Page 101
 
 ## Arrays
+
 
 ## Asynchronous & Synchronous Programming
 
