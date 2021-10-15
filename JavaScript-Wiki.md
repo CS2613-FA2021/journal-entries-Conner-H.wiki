@@ -202,6 +202,24 @@ Eloquent JavaScript Page 101
 
 ## Classes
 
+Classes are the foundation used in Object orientated programing, an object is an instance of a class and automatically has the functions contained within
+
+To make a class, use the class keyword and it must include the constructor function
+
+```
+class example{
+   constructor(parameters){
+       classProperty = parameter;
+   }
+   exampleFunction(parameter){
+      <function body>
+   }
+}
+```
+
+
+Source:
+Eloquent JavaScript Pages 104-106
 <Still_to_add,_use_this_https://www.w3schools.com/js/js_class_intro.asp as source when added>
 
 ## Arrays
