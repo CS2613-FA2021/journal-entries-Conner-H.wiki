@@ -7,6 +7,8 @@ console.log("Welcome to my JavaScript wiki");
 
 ### Brief Overview
 
+JavaScript is primarily used as a scripting language used in many internet web pages, that can utilize object orientated programing and also includes implicit variable declaration, making it similar in a sense to Python, another scripting language that uses implicit variable declaration and can use OOP.
+
 JavaScript, contrary to its name, is not related to Java, but is instead a popular scripting language used most prominently in web services. (Page 6)
 
 Another thing that is important to properly understand JavaScript is that their is no official standard for JavaScript.
@@ -14,6 +16,12 @@ Another thing that is important to properly understand JavaScript is that their 
 ### Standard JavaScript Concepts
 
 ### How does it differ to other languages
+
+JavaScript differs from Java and C as JavaScript is a scripting language, meaning it is interpreted, or turned into machine code while its running, rather than compiled, turned into machine code and then is available to run (javac fileName.java or gcc fileName.c -o exeName, then java fileName or ./exeName). This makes it similar to python, which is a comparison that will come up quite often.
+
+
+[Definition of a scripting Language](https://www.technipages.com/definition/scripting-language)
+
 
 ### Paradigms it uses
 
@@ -54,6 +62,8 @@ Note that a JavaScript number has to to be between -2^1023 to 2^1023 before it j
 Boolean values are the standard **true** or **false** in JavaScript, noting that they are lowercase, and not uppercase like in python
 
 Boolean values can be made by comparison operators and manipulated by logical operators
+
+These allow you to use while loops and if statements; two incredibly useful tools in any programming language
 
 Source:
 
@@ -109,6 +119,25 @@ console.log(typeof b);
 ```
 
 ## Loops in JavaScript
+
+The primary loop I use is the while loop, which is generally set up like this
+
+```
+while(boolean){
+    contents of the loop
+
+}
+```
+
+There is another type of loop called a for loop, which is generally set up to run **_for_** some number of times and can be written like this
+
+```
+for(int i = <some value>; i <comparator> <some value>; i<++ or -->){
+   loop body
+}
+```
+
+Note that the incrementor for i can be before or after i
 
 ## Web communication
 
@@ -170,7 +199,39 @@ This calls the method and returns whatever the method returns
 
 Eloquent JavaScript Page 101
 
+
+## Classes
+
+<Still_to_add,_use_this_https://www.w3schools.com/js/js_class_intro.asp as source when added>
+
 ## Arrays
+
+Arrays are a way to store a list of variables, constants, or objects. They allow you to sort, check, and store any amount of parameters.
+
+An array in javaScript is not limited to one type of parameter. I.e. an array can hold a value, a String, and another array. This is the same as with python, which makes sense in a way, as they are both implicit declaration scripting languages.
+
+To make an array:
+```
+<array name> = [what to store in an array];
+arr = z = [1, "String", [2, true]];
+console.log(z);
+
+> [ 1, "String", [ 2, true ] ]
+```
+
+### Array Methods
+
+All arrays have a length property, which gives you how long the array is
+
+To add or remove values after an array is declared, use:
+
+> push and pop to add to the end of the array, this would make it function as a stack
+
+> shift and unshift to add to the start of the array 
+
+
+Source for whole section
+Eloquent JavaScript: Pages 60, 61, 62 & 73
 
 
 ## Asynchronous & Synchronous Programming
