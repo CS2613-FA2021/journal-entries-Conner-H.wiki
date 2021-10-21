@@ -261,7 +261,7 @@ Eloquent JavaScript: Pages 60, 61, 62 & 73
 Asynchronous functions, functions that run in parallel to the main function. This speeds up the run time of the function as it allows multiple instances of the same function to run at the same time until the main function waits for the functions to finish.
 
 ### Example Function
-
+```
 const square = async function(x){return Promise.resolve(x*x)}
 
 const squareTest = async function(){
