@@ -19,6 +19,10 @@ Another thing that is important to properly understand JavaScript is that their 
 
 JavaScript differs from Java and C as JavaScript is a scripting language, meaning it is interpreted, or turned into machine code while its running, rather than compiled, turned into machine code and then is available to run (javac fileName.java or gcc fileName.c -o exeName, then java fileName or ./exeName). This makes it similar to python, which is a comparison that will come up quite often.
 
+JavaScript is pass by value seperating it from Java and python, as parameters in functions copy values, rather than a refernce to the value. This makes JavaScript functions unable to affect values outside of a function.
+
+JavaScript classes are actually easy to use, compared to python.
+
 
 [Definition of a scripting Language](https://www.technipages.com/definition/scripting-language)
 
@@ -252,10 +256,60 @@ Source for whole section
 Eloquent JavaScript: Pages 60, 61, 62 & 73
 
 
-## Asynchronous & Synchronous Programming
+## Asynchronous Programming
 
-## Lambda Functions | Anonymous Functions
+Asynchronous functions, functions that run in parallel to the main function. This speeds up the run time of the function as it allows multiple instances of the same function to run at the same time until the main function waits for the functions to finish.
+
+### Example Function
+
+const square = async function(x){return Promise.resolve(x*x)}
+
+const squareTest = async function(){
+    x = [1,2,3,4,5];
+    squareArray = [];
+    i = 0;
+    while(i < x.length){
+        squareArray = squareArray + [square(x[i])];
+        i = i+1;
+    }
+    await Promise.all(squareArray);
+}
+//This is also used in the idea map
+```
+
+### Promise
+
+A promise is an object used for async programs that holds a value that has multiple states, the two main ones being pending, where the value contained in promise is not finished calculating yet, and finished, where the value is within the function is usable. 
+
+Their is multiple methods that can be used in promises: two of the most important are Promise.resolve(value), which is used to turn a value into a promise, and making it usable in async programming. The next important method is Promise.all(promiseArray), which checks to see if an array of promises are all finished.
+
+### Await
+
+await is a command used in async programming telling the function to wait for any promises following it to be finished before continuing. This combined with .then and an anonymous function allows for the values from the promises to be used in some sort of calculation
+
+## Lambda Functions | Anonymous Functions | Arrow Functions
+
+All of these are the same, just different names. I'll be using the term anonymous function for the rest of this description
+
+Anonymous functions are a type of function declared like this:
+
+```
+const <function name> = (<parameters>) => operation;
+```
+
+can also have curly brackets surrounding operation, not needed though
+
+These are very similar to standard functions, with simpler notation. however, you can combine them with Promises much easier than you can with functions, essentially making one time use functions with the values of a promise
+
+
+Sources:
+[Brief explanation from w3schools](https://www.w3schools.com/Js/js_arrow_function.asp)
+
+Textbook pages 45 & 46
+
 
 ## Extra sources
 console.log() came from Eloquent JavaScript page 15
+
+### Idea Map Sources
 
