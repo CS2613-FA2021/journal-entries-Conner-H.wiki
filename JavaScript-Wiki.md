@@ -311,5 +311,47 @@ Textbook pages 45 & 46
 ## Extra sources
 console.log() came from Eloquent JavaScript page 15
 
-### Idea Map Sources
+## Idea Map Sources
+### Syntax & Semantics
+
+https://javascript.info/intro 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference 
+
+### Under the Hood
+
+https://javascript.info/intro 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/ReferenceJavascript  
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management 
+
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Client-side_storage 
+
+https://felixgerschau.com/javascript-memory-management/ 
+
+https://www.geeksforgeeks.org/call-by-value-vs-call-by-reference-in-javascript/ 
+
+https://www.w3docs.com/learn-javascript/garbage-collection.html 
+
+https://www.javascriptinstitute.org/javascript-tutorial/history-of-javascript/ 
+
+https://www.w3schools.in/javascript-tutorial/history-of-javascript/ 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/About_JavaScript 
+
+### Data structures and libraries
+https://www.educative.io/blog/javascript-data-structures 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures 
+
+https://www.educba.com/javascript-vs-node-dot-js/ 
+
+### Supported Paradigms
+
+https://ageek.dev/js-paradigms 
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/About_JavaScript 
+
+
 
