@@ -13,24 +13,56 @@ JavaScript, contrary to its name, is not related to Java, but is instead a popul
 
 Another thing that is important to properly understand JavaScript is that their is no official standard for JavaScript.
 
-### Standard JavaScript Concepts
-
 ### How does it differ to other languages
 
 JavaScript differs from Java and C as JavaScript is a scripting language, meaning it is interpreted, or turned into machine code while its running, rather than compiled, turned into machine code and then is available to run (javac fileName.java or gcc fileName.c -o exeName, then java fileName or ./exeName). This makes it similar to python, which is a comparison that will come up quite often.
 
-JavaScript is pass by value seperating it from Java and python, as parameters in functions copy values, rather than a refernce to the value. This makes JavaScript functions unable to affect values outside of a function.
+JavaScript is pass by value seperating it from Java and python, as parameters in functions copy values, rather than a reference to the value. This makes JavaScript functions unable to affect values outside of a function.
 
 JavaScript classes are actually easy to use, compared to python.
 
+[pass by value vs address](https://www.geeksforgeeks.org/call-by-value-vs-call-by-reference-in-javascript/)
 
 [Definition of a scripting Language](https://www.technipages.com/definition/scripting-language)
 
 
 ### Paradigms it uses
 
+Javascript can be used in many different ways. It can be used as an OOP, using its inbuilt class function to create objects to do anything you want, along with its easy to use function function, allowing it to be used as a functional programming language.
+
+It can also be used as a procedural programming language, but none of these are incredibly unique to JS
+
+
+[JS Paradigms](https://ageek.dev/js-paradigms)
+
+[procedural programming language](https://teachcomputerscience.com/procedural-languages/)
+
+### My opinion
+
+JS Pros:
+- simple syntax, familiar to any user of Java or C
+
+- can be used to program in a variety of ways
+
+- is a scripting language, and I prefer scripting languages over compiled languages, just quicker to run and test, which is how I prefer to program
+
+- Strings are a basic datatype, which is not true for all languages, aka C
+
+
+JS Cons:
+- importing needs to be in modules, which I still don't grasp
+
+- Personally dislike dynamic datatypes
+
+- All number based datatypes being classified as one datatype seems inefficient
+
+
 
 ## Data types in JavaScript
+
+All of the following data types are JavaScript's primitive data types, this means that memory is allocated immediately upon declaration, with a non dynamic size 
+
+[JS Memory Allocation](https://felixgerschau.com/javascript-memory-management/)
 
 ### Number
 
@@ -58,8 +90,36 @@ to output
 
 Note that a JavaScript number has to to be between -2^1023 to 2^1023 before it just says infinity from my testing, so I don't see much of a size limit in terms of how large a number can be for any practical purpose.
 
+Source:
+Eloquent JS page 11 & 12
 
 ### Strings
+
+JavaScript strings are arrays of characters, but characters are not their own datatypes in this.
+
+you can get individual characters from Strings by:
+```
+x = "apple"
+console.log(x[2]);
+//p
+```
+
+Strings can also be concatenated by using + 
+```
+x = "apple"
+x = x+x
+//x = appleapple
+```
+
+There is also a litany of functions & properties that the string datatype can use, including but not limited to
+
+>String.search(String s): return the index of the first showing of x
+
+>String.slice(number start, number stop): return a new string made up of the old string from index start to index stop, including start but not stop
+
+>String.length : property holding the Strings length
+
+Eloquent JS Pages 13, 14, 15, 74, 75
 
 ### Boolean
 
@@ -115,6 +175,9 @@ JavaScript, similarly to python, has a function that returns the type of the var
 
 It is called typeof()
 
+Source:
+Eloquent JavaScript Pages 15 & 16
+
 Example:
 ```
 b = "Banana";
@@ -141,9 +204,10 @@ for(int i = <some value>; i <comparator> <some value>; i<++ or -->){
 }
 ```
 
+Eloquent JavaScript Page 31 & 33
+
 Note that the incrementor for i can be before or after i
 
-## Web communication
 
 ## Functions
 
@@ -160,6 +224,11 @@ Any variable or constant declared in function is local to the function, to use a
 > return variable/constant
 
 These functions need to be declared _**before**_ it is used. 
+
+JavaScript functions seem to be a constant that runs a function when ran, rather than a traditional function from Java or C
+
+Source:
+Eloquent JS Page 40
 
 
 
@@ -178,8 +247,6 @@ let <objectName> = {
 ```
 
 For some reason, to declare a property to be attached to an object, you use a colon instead of an equals sign which is unique to JS as far as I know. It also uses comma's to separate objectProperty declarations, which combined with the implicit declaration of types, makes an object declaration look closer to a dictionary, using key value pairs, rather than a traditional object.
-
-<Look into this further>
 
 To call any of the properties in an object; just use `objectName.objectProperty` and it will return the attached value
 
@@ -224,7 +291,7 @@ class example{
 
 Source:
 Eloquent JavaScript Pages 104-106
-<Still_to_add,_use_this_https://www.w3schools.com/js/js_class_intro.asp as source when added>
+[Basic JS classes](https://www.w3schools.com/js/js_class_intro.asp)
 
 ## Arrays
 
@@ -286,6 +353,13 @@ Their is multiple methods that can be used in promises: two of the most importan
 ### Await
 
 await is a command used in async programming telling the function to wait for any promises following it to be finished before continuing. This combined with .then and an anonymous function allows for the values from the promises to be used in some sort of calculation
+
+Sources:
+[Promise Tutorial](https://www.freecodecamp.org/news/how-to-write-a-javascript-promise-4ed8d44292b8/)
+
+[Promise Explanation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+
+[How to use Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)
 
 ## Lambda Functions | Anonymous Functions | Arrow Functions
 
