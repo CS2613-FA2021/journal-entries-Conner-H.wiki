@@ -343,6 +343,7 @@ if using get, send null, otherwise, you send the info needed
 Note XMLHttpRequests return undefined, I found this out the hard way
 
 My many sources:
+
 [Rapid Api](https://rapidapi.com/apidojo/api/imdb8/)
 
 [Basic tutorial on XMLHttpRequests](https://javascript.info/xmlhttprequest)
@@ -358,6 +359,7 @@ My many sources:
 [XMLHttpRequest return 1](https://stackoverflow.com/questions/32413584/why-does-this-xmlhttprequest-return-undefined)
 
 [XMLHttpRequest return 2 (reddit link)](https://www.reddit.com/r/learnjavascript/comments/povbzo/undefined_returned_from_an_xmlhttprequest_when/)
+
 [xhr2 synch not working](https://github.com/pwnall/node-xhr2/issues/19)
 
 [This helped me figure out how to activate asynch](https://stackoverflow.com/questions/3760319/how-to-force-a-program-to-wait-until-an-http-request-is-finished-in-javascript)
