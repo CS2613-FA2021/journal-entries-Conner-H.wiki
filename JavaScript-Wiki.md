@@ -90,9 +90,11 @@ to output
 
 Note that a JavaScript number has to to be between -2^1023 to 2^1023 before it just says infinity from my testing, so I don't see much of a size limit in terms of how large a number can be for any practical purpose.
 
+A useful method is Math.round(x), which rounds numbers to the nearest integer (turns a double into a integer in java)
+
 Source:
 Eloquent JS page 11 & 12
-
+[Math.round](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/round)
 ### Strings
 
 JavaScript strings are arrays of characters, but characters are not their own datatypes in this.
