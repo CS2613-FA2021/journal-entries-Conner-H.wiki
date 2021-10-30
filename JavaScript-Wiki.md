@@ -322,6 +322,48 @@ To add or remove values after an array is declared, use:
 Source for whole section
 Eloquent JavaScript: Pages 60, 61, 62 & 73
 
+##Synchronous XMLHttpRequests
+
+Needs to use
+>    var XMLHttpRequest = require("xmlhttprequest").XMLHttpRequest;
+
+using
+>     var XMLHttpRequest = require("xhr").XMLHttpRequest;
+
+will cause issues as xhr does not support synchronous XMLHttpRequests, at least for me
+
+TO make a request:
+Make an XMLHttpRequest object
+if going to an outside source, set withCredentials to true
+make an event listener for when its readyState == done
+.open(type of request, the link you want to use, false so its synch)
+.setRequestHeader additional information.
+if using get, send null, otherwise, you send the info needed
+
+Note XMLHttpRequests return undefined, I found this out the hard way
+
+My many sources:
+[Rapid Api](https://rapidapi.com/apidojo/api/imdb8/)
+
+[Basic tutorial on XMLHttpRequests](https://javascript.info/xmlhttprequest)
+
+[how the ready state works](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/readyState)
+
+[More basics on XMLHttpRequests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
+
+[Synch and Asynch XMLHttpRequests (suprisingly not that useful)](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Synchronous_and_Asynchronous_Requests)
+
+[XMLHttprequest](http://zuga.net/articles/node-errors-referenceerror-xmlhttprequest-is-not-defined/)
+
+[XMLHttpRequest return 1](https://stackoverflow.com/questions/32413584/why-does-this-xmlhttprequest-return-undefined)
+
+[XMLHttpRequest return 2 (reddit link)](https://www.reddit.com/r/learnjavascript/comments/povbzo/undefined_returned_from_an_xmlhttprequest_when/)
+[xhr2 synch not working](https://github.com/pwnall/node-xhr2/issues/19)
+
+[This helped me figure out how to activate asynch](https://stackoverflow.com/questions/3760319/how-to-force-a-program-to-wait-until-an-http-request-is-finished-in-javascript)
+
+Along with all the given examples in class, which helped me create and debug my assignments
+
 
 ## Asynchronous Programming
 
@@ -382,7 +424,11 @@ Sources:
 Textbook pages 45 & 46
 
 
-## Extra sources
+## Extra sources that don't fit any other section
+[How to read command line inputs 1](https://attacomsian.com/blog/nodejs-read-input-from-cli)
+
+[How to read command line inputs 2](https://nodejs.dev/learn/accept-input-from-the-command-line-in-nodejs)
+
 console.log() came from Eloquent JavaScript page 15
 
 ## Idea Map Sources
