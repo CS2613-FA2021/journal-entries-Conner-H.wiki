@@ -112,9 +112,27 @@ To make a quote
 ```
 `("Apple" "Bananna" "Carrot")
 ```
+Two function that are useful for manipulating lists are map and set remove
+
+```
+(map func-name list1...)
+```
+
+This applies the function func-name to all values in the input lists (if func-name took 2 parameters, x, y, then it would take and test all the values in the lists to make a new list)
+
+```
+(set-remove list val)
+```
+
+Set-remove removes all instances of val from the list
 
 Source:
+
 [Beautiful Racket](https://beautifulracket.com/explainer/lists.html)
+
+[Set-remove](https://docs.racket-lang.org/reference/sets.html#%28def._%28%28lib._racket%2Fset..rkt%29._set-remove%29%29)
+
+[map](https://docs.racket-lang.org/reference/pairs.html#(def._((lib._racket/private/map..rkt)._map)))
 
 
 ## Racket Conditionals
