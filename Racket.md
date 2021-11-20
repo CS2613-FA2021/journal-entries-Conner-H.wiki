@@ -7,8 +7,8 @@
 Racket is a part of the Lisp/Scheme family of programming languages, mostly notable for being a programming language with language orientated programming being integrated into it. It was started as an open source project in the 90's and declared itself a distinct programing language from Scheme, which it was built off of in 2010. Note that racket is neither just interpreted, like JS or python, or compiled, like Java or C, but can be set up to execute in multiple ways, one of the ways of compiling is the default though.
 
 [Racket docs - compilation](https://docs.racket-lang.org/reference/compiler.html)
-[Racket History] (https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
-[Racket language orientated] (https://felleisen.org/matthias/manifesto/sec_pl-pl.html)
+[Racket History](https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
+[Racket language orientated](https://felleisen.org/matthias/manifesto/sec_pl-pl.html)
 
 ### What's unique
 
@@ -55,9 +55,13 @@ Chars are unicode characters, they can be used on their own (leading with #\ or 
 A string is an list of chars, surrounded by a " ". 
 
 [Booleans 1](https://docs.racket-lang.org/guide/booleans.html)
+
 [Booleans 2](https://beautifulracket.com/explainer/booleans-and-conditionals.html)
+
 [Chars](https://docs.racket-lang.org/guide/characters.html)
+
 [Strings 1](https://docs.racket-lang.org/guide/strings.html)
+
 [Strings 2](https://beautifulracket.com/explainer/stringlike-types.html)
 
 ## Racket Variable Declarations
