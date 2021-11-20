@@ -4,7 +4,10 @@
 
 ## What is Racket
 
-### A brief overview
+Racket is a part of the Lisp/Scheme family of programming languages, mostly notable for being a programming language with language orientated programming being integrated into it. It was started as an open source project in the 90's and declared iteself a distinct programing language from Scheme, which it was built off of in 2010.
+
+[Racket History] (https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
+[Racket language orientated] (https://felleisen.org/matthias/manifesto/sec_pl-pl.html)
 
 ### What's unique
 
@@ -12,16 +15,25 @@ Rackets syntax is incredibly unique when compared to any programming language I'
 
 A language that is able to be used to create other languages within it is something that I can only find a few references to outside of racket and are either listed in wikipedia or [this one paper on meta-lisp](https://www.researchgate.net/publication/322499807_Language_Oriented_Programming_in_Meta-Lisp). This alone seems to make almost completely unique.
 
+It just feels different to use compared to any other language I used beofre that I'm finding it hard to explain in more detail what makes it unique other than to say nearly all of it. It has similar data types, can make functions, and has a garbage collector, making it similar to JS, Python and Java in that way, but I feel like thats where the similarities really end.
+
 [Racket basic explanation](https://www.cleverism.com/skills-and-tools/racket/)
 
-
-
 ### Why use it
+
+This is the section I have least defined, because racket at its core is very niche, as using the numbers found in beautiful racket, it makes up less than 0.05% of projects on github. This doesn't mean it doesn't have uses though, as the ability to make programming languages in it easily gives it a strong niche, just one that is not often used. Otherwise, its main uses seems to be academic in studying programing languages.
+
+[A class that explains why it uses racket](https://www.cs.uni.edu/~wallingf/teaching/cs3540/resources/scheme-faq.html)
+
+[where I got the numbers from](https://beautifulracket.com/appendix/why-racket-why-lisp.html)
 
 ### Supported Paradigms
 
 Racket is a programming language that contains a paradigm that is nearly unique to just it, being language orientated programming, though it can also be used for OOP and functional programming just as well.
 
+### My opinion
+
+I think that racket is a good thing to learn, if purely to be introduced to a new family of programming languages. it also broadens my horizons on what a programming language is beyond looking at the more _"traditional"_ languages. It has its uses, and can be a useful tool that I can see myself using again if I need to make a fairly simple program that either needs to use its own scripts, or to do recursion, as I did find that increadibly simple to use in Racket compared to most other languages I've learned.
 
 ## Racket Data
 
@@ -33,11 +45,44 @@ Numbers are obvious, they are just numbers, int, double, float, long, none of th
 
 [Numbers](https://beautifulracket.com/explainer/numbers.html)
 
+Booleans are another simple datatype, where there is two values #t, which is true, and #f, which is false. These are used a lot in conditional statements
 
+Chars are unicode characters, they can be used on their own (leading with #\ or #\u if it is printable or unprintable, or, more commonly in a string
 
-## Racket Declarations
+A string is an list of chars, surrounded by a " ". 
+
+[Booleans 1](https://docs.racket-lang.org/guide/booleans.html)
+[Booleans 2](https://beautifulracket.com/explainer/booleans-and-conditionals.html)
+[Chars](https://docs.racket-lang.org/guide/characters.html)
+[Strings 1](https://docs.racket-lang.org/guide/strings.html)
+[Strings 2](https://beautifulracket.com/explainer/stringlike-types.html)
+
+## Racket Variable Declarations
+
+To declare a variable in racket
+
+```
+(define var-name value)
+```
+
+Some examples
+```
+(define x 3)
+(define y "apple")
+(define z #t)
+
+```
+
 
 ## Racket Functions
+
+Racket functions are declared the same way a racket data type is
+
+```
+(define (function-name p1 p2 p3)
+   (function-body)
+)
+```
 
 ## Racket Lists
 
@@ -66,6 +111,22 @@ Source:
 
 
 ## Racket Conditionals
+A conditional in racket creates what is effectively a if else if ... else statement
+
+```
+(cond
+    [(test1? cond1 cond2) (statement if test1? returns #t)]
+    [(test2? cond1) (statement if test1? returns #f and test2? returns #t)]
+    [(else)(statement if test1? returns #f and test2? returns #f)])
+```
+
+Some useful tests are
+* equal? - checks if two values are equal
+* list? - checks if the value is a list
+* empty? - checks if a list is empty, really useful for recursions
+* boolean? - checks if a value is a boolean
+
+
 
 ## Racket Recursion
 
@@ -77,5 +138,33 @@ Recursion is a key piece to using Racket properly alongside a list, To make a re
 >
 > use conditionals (shown above) to check for the base case of the recursion
 
-## Racket Loops 
+## Stuff about Racket under the hood
+
+I dont know where else to add this - notes I made on under the hood for my part of the idea map.
+
+* Racket has built in garbage collection that works when an object is unreachable, and not used in the program. 
+
+[racket docs – Language Model – Evaluation Model – Garbage Collection](https://docs.racket-lang.org/reference/eval-model.html#%28part._gc-model%29)
+
+*  Orignially a version of scheme, which is part of the lisp family of programs. This version was heavily adapted and adjusted by the creators of racket to suit their needs until it contained enough significant differences that the creators renamed it to Racket. 
+
+[mit link](https://web.mit.edu/racket_v612/amd64_ubuntu1404/racket/doc/inside/overview.html)
+
+[creator website](https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
+
+
+* It is not limited to specific operating systems. It is also able to find out system information which is useful as certain os’s use different file systems and paths to files.
+
+[main Racket Website](https://racket-lang.org/)
+
+[random blog that talked about the history of racket that I barely used (its hard to find sources that don't link to tennis)](https://www.answersjet.com/2021/06/racket-programming-language-history-features-applications-why-should-learn.html)
+
+[os stuff](https://docs.racket-lang.org/reference/os.html)
+
+* Racket has basic built-in debugging when an exception is made, but using additional libraries can expand on its capabilities. Furthermore, All base racket functions are made to check input parameters to ensure that they will never create an error on their use.
+
+[racket docs – unsafe](https://docs.racket-lang.org/reference/unsafe.html#%28tech._unsafe%29)
+
+[racket docs – debugging](https://docs.racket-lang.org/reference/debugging.html)
+
 
