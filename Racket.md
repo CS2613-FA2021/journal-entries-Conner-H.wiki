@@ -4,8 +4,9 @@
 
 ## What is Racket
 
-Racket is a part of the Lisp/Scheme family of programming languages, mostly notable for being a programming language with language orientated programming being integrated into it. It was started as an open source project in the 90's and declared iteself a distinct programing language from Scheme, which it was built off of in 2010.
+Racket is a part of the Lisp/Scheme family of programming languages, mostly notable for being a programming language with language orientated programming being integrated into it. It was started as an open source project in the 90's and declared itself a distinct programing language from Scheme, which it was built off of in 2010. Note that racket is neither just interpreted, like JS or python, or compiled, like Java or C, but can be set up to execute in multiple ways, one of the ways of compiling is the default though.
 
+[Racket docs - compilation](https://docs.racket-lang.org/reference/compiler.html)
 [Racket History] (https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
 [Racket language orientated] (https://felleisen.org/matthias/manifesto/sec_pl-pl.html)
 
@@ -13,15 +14,17 @@ Racket is a part of the Lisp/Scheme family of programming languages, mostly nota
 
 Rackets syntax is incredibly unique when compared to any programming language I've seen before, though it seems to be based on the Lisp family of languages, though I don't know enough or anything really about Lisp to compare it to Lisp.
 
-A language that is able to be used to create other languages within it is something that I can only find a few references to outside of racket and are either listed in wikipedia or [this one paper on meta-lisp](https://www.researchgate.net/publication/322499807_Language_Oriented_Programming_in_Meta-Lisp). This alone seems to make almost completely unique.
+A language that is able to be used to create other languages within it is something that I can only find a few references to outside of racket and are either listed in Wikipedia or [this one paper on meta-lisp](https://www.researchgate.net/publication/322499807_Language_Oriented_Programming_in_Meta-Lisp). This alone seems to make almost completely unique.
 
-It just feels different to use compared to any other language I used beofre that I'm finding it hard to explain in more detail what makes it unique other than to say nearly all of it. It has similar data types, can make functions, and has a garbage collector, making it similar to JS, Python and Java in that way, but I feel like thats where the similarities really end.
+It just feels different to use compared to any other language I used before that I'm finding it hard to explain in more detail what makes it unique other than to say nearly all of it. It has similar data types, can make functions, and has a garbage collector, making it similar to JS, Python and Java in that way, but I feel like that's where the similarities really end.
 
 [Racket basic explanation](https://www.cleverism.com/skills-and-tools/racket/)
 
+[racket docs – Language Model – Evaluation Model – Garbage Collection](https://docs.racket-lang.org/reference/eval-model.html#%28part._gc-model%29)
+
 ### Why use it
 
-This is the section I have least defined, because racket at its core is very niche, as using the numbers found in beautiful racket, it makes up less than 0.05% of projects on github. This doesn't mean it doesn't have uses though, as the ability to make programming languages in it easily gives it a strong niche, just one that is not often used. Otherwise, its main uses seems to be academic in studying programing languages.
+This is the section I have least defined, because racket at its core is very niche, as using the numbers found in beautiful racket, it makes up less than 0.05% of projects on git-hub. This doesn't mean it doesn't have uses though, as the ability to make programming languages in it easily gives it a strong niche, just one that is not often used. Otherwise, its main uses seems to be academic in studying programing languages.
 
 [A class that explains why it uses racket](https://www.cs.uni.edu/~wallingf/teaching/cs3540/resources/scheme-faq.html)
 
@@ -138,22 +141,13 @@ Recursion is a key piece to using Racket properly alongside a list, To make a re
 >
 > use conditionals (shown above) to check for the base case of the recursion
 
-## Stuff about Racket under the hood
+## Sources I used for the idea map (only includes under the hood)
 
-I dont know where else to add this - notes I made on under the hood for my part of the idea map.
+[Racket docs - compilation](https://docs.racket-lang.org/reference/compiler.html)
 
-* Racket has built in garbage collection that works when an object is unreachable, and not used in the program. 
+[racket docs – unsafe](https://docs.racket-lang.org/reference/unsafe.html#%28tech._unsafe%29)
 
-[racket docs – Language Model – Evaluation Model – Garbage Collection](https://docs.racket-lang.org/reference/eval-model.html#%28part._gc-model%29)
-
-*  Orignially a version of scheme, which is part of the lisp family of programs. This version was heavily adapted and adjusted by the creators of racket to suit their needs until it contained enough significant differences that the creators renamed it to Racket. 
-
-[mit link](https://web.mit.edu/racket_v612/amd64_ubuntu1404/racket/doc/inside/overview.html)
-
-[creator website](https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
-
-
-* It is not limited to specific operating systems. It is also able to find out system information which is useful as certain os’s use different file systems and paths to files.
+[racket docs – debugging](https://docs.racket-lang.org/reference/debugging.html)
 
 [main Racket Website](https://racket-lang.org/)
 
@@ -161,10 +155,8 @@ I dont know where else to add this - notes I made on under the hood for my part 
 
 [os stuff](https://docs.racket-lang.org/reference/os.html)
 
-* Racket has basic built-in debugging when an exception is made, but using additional libraries can expand on its capabilities. Furthermore, All base racket functions are made to check input parameters to ensure that they will never create an error on their use.
+[mit link](https://web.mit.edu/racket_v612/amd64_ubuntu1404/racket/doc/inside/overview.html)
 
-[racket docs – unsafe](https://docs.racket-lang.org/reference/unsafe.html#%28tech._unsafe%29)
+[creator website](https://felleisen.org/matthias/manifesto/Racket__Historically_Speaking.html)
 
-[racket docs – debugging](https://docs.racket-lang.org/reference/debugging.html)
-
-
+[racket docs – Language Model – Evaluation Model – Garbage Collection](https://docs.racket-lang.org/reference/eval-model.html#%28part._gc-model%29)
