@@ -163,6 +163,45 @@ Recursion is a key piece to using Racket properly alongside a list, To make a re
 >
 > use conditionals (shown above) to check for the base case of the recursion
 
+
+## Racket XML Functions
+
+Racket can read and parse xml files using the xml library
+
+Some functions that are useful
+
+(require xml) is needed to get the functions needed to properly manipulate xml files
+
+(require xml/path) gets the se-path functions
+
+(open-input-file file) opens a file
+
+(read-xml/document open-file) turns that file into an xml document
+
+(eliminate-whitespace) eliminates whitespace from a document
+
+(document-element xml-doc) makes the file turned into a document
+
+(xml -> xexpr open-xml-document) turns the xml document into an xexpr that can be worked with
+
+(se-path* '(tag) xexpr) to get the value of  the first tag from an expression
+
+(se-path*/list '(tag) xexpr) does the same as the previous func, but gets all tags and puts them in a list
+
+[document](https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._document-element%29%29)
+
+### Sources for functions
+
+[open file](https://docs.racket-lang.org/reference/file-ports.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._open-input-file%29%29)
+
+[read file](https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._read-xml%2Fdocument%29%29)
+
+[eliminate-whitespace](https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._eliminate-whitespace%29%29)
+
+[xml to xexpr](https://docs.racket-lang.org/xml/index.html#%28def._%28%28lib._xml%2Fmain..rkt%29._xml-~3exexpr%29%29)
+
+[se-path](https://docs.racket-lang.org/xml/index.html#%28part._.Simple_.X-expression_.Path_.Queries%29)
+
 ## Sources I used for the idea map (only includes under the hood)
 
 [Racket docs - compilation](https://docs.racket-lang.org/reference/compiler.html)
