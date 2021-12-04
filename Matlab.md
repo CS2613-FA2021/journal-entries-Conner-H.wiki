@@ -11,6 +11,8 @@ Matlab is a very unique programming language as it was never really intended to 
 Its primarily used as a scripting language, though you can also run code in its command prompt similarly to Python.
 [Scripts & MATLAB](https://www.mathworks.com/company/newsletters/articles/a-brief-history-of-matlab.html)
 
+Fun fact: Semicolons are not required, and any code without one will output the result to the command prompt
+(I have no source, just did it by accident enough :) )
 
 ### Supported paradigms
 
@@ -90,7 +92,11 @@ Matlab has numerous ways for allowing users to store the data it creates, but th
 
 ### Tables
 
-Tables are a 
+Tables are data structures that store multivariable values.
+
+Generally is created using the functions table() or readtable(file, extra options)
+
+To access values from a table, use table{valueIndex, varIndex}
 
 [Tables](https://www.mathworks.com/help/matlab/tables.html)
 
@@ -101,6 +107,12 @@ All of these are effectively the same, vectors are 2d arrays, matrices are 3d ar
 Arrays are data structures that hold one datatype in cells, that can be indexed into and manipulated, they can be of any size and are denoted as (rows, columns), with vectors columns value always being 1. 
 
 Matlab arrays are unique in the sense that it starts indexing at 1 rather than 0 as more conventional languages do
+
+To concantenate arrays in Matlab do
+
+```
+newArr = [arr1 arr2];
+```
 
 [Arrays](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html)
 
