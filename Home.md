@@ -3,7 +3,7 @@
 
 ## [Python](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Python)
 ## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Javascript-Wiki)
-## [Matlab]
+## [Matlab](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Matlab)
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-Conner-H/wiki/Racket)
 
 ## Markdown Notes
