@@ -87,7 +87,25 @@ Matlab has numerous ways for allowing users to store the data it creates, but th
 
 ### structures
 
-[structures]
+Structures in Matlab are most similar to structures in C, where you create an object that can store multiple variables.
+
+```
+struct.x = 5;
+struct.y = 6;
+
+disp(struct.x * struct.y);
+
+```
+
+There is no limitation as far as I know for what you can store within a structure, including but not limited to 
+
+```
+struct.g = "Apple" %Strings
+struct.s = struct %a copy of itself (does not include the copy ie not infinite)
+struct.a = [1 5 "Apple"] %an array of mixed variables
+```
+
+[structures](https://www.mathworks.com/help/matlab/ref/struct.html?s_tid=doc_ta)
 [struct arrays vs cell arrays](https://www.mathworks.com/help/matlab/matlab_prog/cell-vs-struct-arrays.html)
 
 ### Tables
@@ -132,6 +150,17 @@ Matlab has inbuilt plotting of multiple types of graphs, including but not limit
 
 These are the main ones for plotting 2d and 3d data, but there are many more listed [here](https://www.mathworks.com/help/matlab/creating_plots/types-of-matlab-plots.html)
 
+Other useful plot functions are
+>legend() | used to create a legend on the graph [legend link](https://www.mathworks.com/help/matlab/ref/legend.html?s_tid=doc_ta)
+>
+>xlabel() & ylabel() | used to label x & y axises [xlabel link](https://www.mathworks.com/help/matlab/ref/xlabel.html?s_tid=doc_ta)
+>
+>title() | used to create the graphs title [title link](https://www.mathworks.com/help/matlab/ref/title.html?searchHighlight=title&s_tid=srchtitle_title_1)
+>
+>hold on & hold off |allows for multiple plots on the same graph [hold link](https://www.mathworks.com/help/matlab/ref/hold.html?s_tid=doc_ta)
+
+
+
 ### Plot
 
 plot is the quintessential Matlab graph, it takes two arrays of data, or a table with specific variables mentioned, and plots them.
@@ -148,9 +177,18 @@ This results in a graph like this
 
 ### Scatter
 
-creating a scatter graph is essentially the same as with plot, but the graph is a scatter plot, I dont really know what to add
+creating a scatter graph is essentially the same as with plot, but the graph is a scatter plot.
+
+It can also be combined with fit to create a line of best fit between the x and y values of the scatter plot.
+
+```
+fitLine = fit(x, y, 'type of fit');
+plot(fitLine, x, y);
+```
 
 [scatter info](https://www.mathworks.com/help/matlab/ref/scatter.html)
+
+[fit info](https://www.mathworks.com/help/curvefit/fit.html)
 ### Surf
 
 Surf emulates plot in functionality, taking a matrix of any size, or 3 input vectors, and plotting them in 3d
